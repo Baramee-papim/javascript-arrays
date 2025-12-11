@@ -22,3 +22,13 @@ const employees = [
 ];
 
 // Start coding here
+const updateEmployees = employees;
+const kodyIndex = updateEmployees.findIndex(
+  (employee) => employee.name === "Kody"
+);
+
+if (kodyIndex !== -1) {
+  updateEmployees.splice(kodyIndex, 1);
+}
+
+console.log(employees);

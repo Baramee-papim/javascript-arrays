@@ -12,3 +12,7 @@ const employees = [
 ];
 
 // Start coding here
+const alex = employees.find((employee) => employee.name === "Alex");
+alex.hobbies.push("Watching basketball");
+
+console.log(employees[1]);

@@ -42,7 +42,33 @@ let orders = [
 ];
 
 // Start coding here
-let isArray;
+let isArray = Array.isArray(orders);
 let creditCardTypeOfBlindermann;
 let productQuantityOfJoannet;
 let totalPurchaseOfDary;
+
+const blindermann = orders.find(
+  (order) => order.customerName === "Toinette Blindermann"
+);
+creditCardTypeOfBlindermann = blindermann.creditCardType;
+blindermann.creditCardType = "visa";
+
+const joannet = orders.find((order) => order.customerName === "Anjela Joannet");
+productQuantityOfJoannet = joannet.productQuantity;
+
+const dary = orders.find((order) => order.customerName === "Celia Dary");
+totalPurchaseOfDary = dary.productPrice * dary.productQuantity;
+
+const updateOrders = orders;
+const hugkIndex = updateOrders.findIndex(
+  (order) => order.customerName === "Brenn Hugk"
+);
+if (hugkIndex !== -1) {
+  updateOrders.splice(hugkIndex, 1);
+}
+
+console.log(isArray);
+console.log(creditCardTypeOfBlindermann);
+console.log(productQuantityOfJoannet);
+console.log(totalPurchaseOfDary);
+console.log(orders);

@@ -11,6 +11,13 @@ const employees = [
   },
 ];
 // Start coding here
-let alex;
-let alexHobbies;
-let alexAndJamesAge;
+const alexEmployee = employees.find((employee) => employee.name === "Alex");
+const jamesEmployee = employees.find((employee) => employee.name === "James");
+
+let alex = alexEmployee.name;
+let alexHobbies = alexEmployee.hobbies;
+let alexAndJamesAge = alexEmployee.age + jamesEmployee.age;
+
+console.log(alex);
+console.log(alexHobbies);
+console.log(alexAndJamesAge);
